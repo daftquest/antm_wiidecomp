@@ -1,0 +1,10 @@
+# See config.example.yml for documentation.
+object_base: orig/R6ME5Z
+extract_objects: true
+object: sys/main.dol
+hash: 053c0a9c8e05b1c4f117ef3a6c31ed9aaa0c13ce
+symbols: config/R6ME5Z/symbols.txt
+splits: config/R6ME5Z/splits.txt
+# Change this to match the linker version.
+# See config.example.yml for a list.
+mw_comment_version: 11
