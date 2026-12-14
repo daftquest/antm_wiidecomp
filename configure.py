@@ -295,6 +295,71 @@ config.libs = [
             Object(NonMatching, "Runtime.PPCEABI.H/__init_cpp_exceptions.cpp"),
         ],
     },
+    {
+        "lib": "Game",
+        "mw_version": config.linker_version,
+        "cflags": cflags_base,
+        "progress_category": "game",
+        "objects": [
+            Object(
+                Matching,
+                "auto_03_8002CDDC_text",
+                source="auto_03_8002CDDC_text.c",
+            ),
+        ],
+    },
+    {
+        "lib": "Game",
+        "mw_version": config.linker_version,
+        "cflags": cflags_base,
+        "progress_category": "game",
+        "objects": [
+            Object(
+                Matching,
+                "auto_03_8004A0BC_text",
+                source="auto_03_8004A0BC_text.c",
+            ),
+        ],
+    },
+    {
+        "lib": "Game",
+        "mw_version": config.linker_version,
+        "cflags": cflags_base,
+        "progress_category": "game",
+        "objects": [
+            Object(
+                Matching,
+                "auto_03_8005A510_text",
+                source="auto_03_8005A510_text.c",
+            ),
+        ],
+    },
+    {
+        "lib": "Game",
+        "mw_version": config.linker_version,
+        "cflags": cflags_base,
+        "progress_category": "game",
+        "objects": [
+            Object(
+                Matching,
+                "auto_03_8006F3A0_text",
+                source="auto_03_8006F3A0_text.c",
+            ),
+        ],
+    },
+    {
+        "lib": "Game",
+        "mw_version": config.linker_version,
+        "cflags": cflags_base,
+        "progress_category": "game",
+        "objects": [
+            Object(
+                Matching,
+                "auto_03_80048BAC_text",
+                source="auto_03_80048BAC_text.c",
+            ),
+        ],
+    },
 ]
 
 
