@@ -308,6 +308,7 @@ config.libs = [
             Object(Matching, "auto_03_8006F3A0_text", source="auto_03_8006F3A0_text.c"),
             Object(Matching, "auto_03_80048BAC_text", source="auto_03_80048BAC_text.c"),
             Object(Matching, "auto_03_80072484_text", source="auto_03_80072484_text.c"),
+            Object(NonMatching, "auto_fn_8020DEF0_text", source="auto_fn_8020DEF0_text.c"),
         ],
     },
 ]
